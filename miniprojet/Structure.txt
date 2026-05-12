@@ -1,0 +1,10 @@
+Structure du projet :
+
+todo_project/
+│
+├── main.cpp
+├── Task.h
+├── UrgentTask.h
+├── TaskManager.h
+├── README.md
+├── CMakeLists.txt
